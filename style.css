@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #e9eef5;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 520px;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #1a3c6e;
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 9px;
+  margin-top: 5px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #1a3c6e;
+  box-shadow: 0 0 4px #1a3c6e;
+}
+
+.inline {
+  margin-top: 6px;
+}
+
+.inline input {
+  margin-left: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  display: block;
+  min-height: 16px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  color: #fff;
+}
+
+#submitBtn { background-color: #1a3c6e; }
+#resetBtn  { background-color: #777; }
+button:hover { opacity: 0.85; }
+
+/* Styles for the result page (submit.php) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #555;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #1a3c6e;
+  color: #fff;
+  width: 35%;
+}
+
+.success {
+  text-align: center;
+  color: green;
+  font-weight: bold;
+}
+
+a.back {
+  display: inline-block;
+  margin-top: 15px;
+  color: #1a3c6e;
+}
